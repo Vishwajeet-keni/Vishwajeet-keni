@@ -57,3 +57,12 @@
     </td>
   </tr>
 </table>
+
+
+<p align="center">
+  <a href="">Website</a> &nbsp;•&nbsp;
+  <a href="https://www.linkedin.com/in/vishwajeetkeni/">LinkedIn</a> &nbsp;•&nbsp;
+  <a href="">X</a> &nbsp;•&nbsp;
+  <a href="mailto:kenivishwajeet874@gmail.com">Email</a> &nbsp;•&nbsp;
+  <a href="">Discord</a>
+</p>
