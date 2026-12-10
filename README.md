@@ -1,47 +1,35 @@
-# Hi, I'm Vishwajeet 
+<p align="center">
+  <img src="https://media.giphy.com/media/PkKzNQjwPy7GvxZbfe/giphy.gif" width="50%" height="50%"/>
+</p>
 
-I'm a developer and student who enjoys building things that are purposeful, efficient,
-and well-crafted — from local AI systems to embedded hardware projects.
+<h2 align="center">Tech Stack</h2>
 
----
-
-## About Me
-
--  Python is my primary language — I use it for scripting, automation, and AI projects
--  Daily driving Arch Linux — I care about my tools and how they work
--  Building for the web with modern frontend and backend technologies
--  Hands-on with embedded systems — Arduino, NodeMCU, and Raspberry Pi
--  Interested in local AI, privacy-first software, and offline-capable systems
-
----
-
-## What I Build
-
-- **AI & ML tools** — local LLM applications, speech recognition, private AI assistants
-- **Embedded projects** — sensor integration, automation, IoT with Arduino and NodeMCU
-- **Web applications** — clean, functional interfaces and backend systems
-- **Linux tooling** — scripts, workflows, and environment customization
-
----
-
-## Tech Stack
-
-| Area | Tools |
-|---|---|
-| Languages | Python, JavaScript, C |
-| Embedded | Arduino, NodeMCU, Raspberry Pi |
-| AI / Local LLMs | Ollama, faster-whisper, Piper |
-| UI | PyQt6, HTML/CSS |
-| OS | Arch Linux |
-| Version Control | Git, GitHub |
-
----
-
-## Connect
-
-Feel free to explore my repositories, raise issues, or reach out if you want to collaborate.
-I'm always open to building something meaningful.
-
----
-
-*Writing code that respects the user — private, local, and purposeful.*
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <h4>Languages</h4>
+      <img src="https://skillicons.dev/icons?i=c,cpp,py,java,go,ts,js&perline=7" alt="C, C++, Python, Java, Go, TypeScript, JavaScript" />
+    </td>
+    <td align="center" width="50%">
+      <h4>Web & Databases</h4>
+      <img src="https://skillicons.dev/icons?i=spring,react,nextjs,postgres,mysql,mongodb,redis&perline=7" alt="Spring, React, Next.js, PostgreSQL, MySQL, MongoDB, Redis" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <h4>OS, DevOps, UI & Hardware</h4>
+      <img src="https://skillicons.dev/icons?i=linux,docker,postman,qt,arduino,raspberrypi&perline=6" alt="Linux, Docker, Postman, Qt, Arduino, Raspberry Pi" />
+    </td>
+    <td align="center" width="50%">
+      <h4>Robotics, QML & CAD</h4>
+      <p>
+        <img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2" />
+        <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
+        <img src="https://img.shields.io/badge/QML_%2F_Quickshell-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="QML / Quickshell" />
+        <br />
+        <img src="https://img.shields.io/badge/Fusion_360-FF6B00?style=for-the-badge&logo=autodesk&logoColor=white" alt="Fusion 360" />
+        <img src="https://img.shields.io/badge/FreeCAD-CB333B?style=for-the-badge&logo=freecad&logoColor=white" alt="FreeCAD" />
+      </p>
+    </td>
+  </tr>
+</table>
