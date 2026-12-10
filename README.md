@@ -6,30 +6,53 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="50%">
-      <h4>Languages</h4>
-      <img src="https://skillicons.dev/icons?i=c,cpp,py,java,go,ts,js&perline=7" alt="C, C++, Python, Java, Go, TypeScript, JavaScript" />
-    </td>
-    <td align="center" width="50%">
-      <h4>Web & Databases</h4>
-      <img src="https://skillicons.dev/icons?i=spring,react,nextjs,postgres,mysql,mongodb,redis&perline=7" alt="Spring, React, Next.js, PostgreSQL, MySQL, MongoDB, Redis" />
+    <td><strong>Languages</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+      <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
     </td>
   </tr>
   <tr>
-    <td align="center" width="50%">
-      <h4>OS, DevOps, UI & Hardware</h4>
-      <img src="https://skillicons.dev/icons?i=linux,docker,postman,qt,arduino,raspberrypi&perline=6" alt="Linux, Docker, Postman, Qt, Arduino, Raspberry Pi" />
+    <td><strong>Web & Backend</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring" />
+      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
     </td>
-    <td align="center" width="50%">
-      <h4>Robotics, QML & CAD</h4>
-      <p>
-        <img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2" />
-        <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
-        <img src="https://img.shields.io/badge/QML_%2F_Quickshell-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="QML / Quickshell" />
-        <br />
-        <img src="https://img.shields.io/badge/Fusion_360-FF6B00?style=for-the-badge&logo=autodesk&logoColor=white" alt="Fusion 360" />
-        <img src="https://img.shields.io/badge/FreeCAD-CB333B?style=for-the-badge&logo=freecad&logoColor=white" alt="FreeCAD" />
-      </p>
+  </tr>
+  <tr>
+    <td><strong>OS, Databases & Tools</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+      <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+      <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+      <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Desktop UI</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Qt_5_%2F_6-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="Qt 5 / 6" />
+      <img src="https://img.shields.io/badge/QML_%2F_Quickshell-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="QML / Quickshell" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Robotics, Embedded & CAD</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2" />
+      <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
+      <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
+      <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
+      <img src="https://img.shields.io/badge/Fusion_360-FF6B00?style=for-the-badge&logo=autodesk&logoColor=white" alt="Fusion 360" />
+      <img src="https://img.shields.io/badge/FreeCAD-CB333B?style=for-the-badge&logo=freecad&logoColor=white" alt="FreeCAD" />
     </td>
   </tr>
 </table>
