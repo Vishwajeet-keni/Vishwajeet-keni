@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://media.giphy.com/media/PkKzNQjwPy7GvxZbfe/giphy.gif" width="480" alt="Banner GIF" />
+  <img src="https://media.giphy.com/media/PkKzNQjwPy7GvxZbfe/giphy.gif" width="800" alt="Banner GIF" />
 </p>
 
 <h2 align="center">Tech Stack</h2>
